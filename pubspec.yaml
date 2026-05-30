@@ -1,0 +1,70 @@
+name: solidari_flutter
+description: Solidari — App de doações e solidariedade
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cached_network_image: ^3.3.1
+  flutter_map: ^7.0.0
+  latlong2: ^0.9.0
+  geolocator: ^13.0.0
+  http: ^1.2.0
+  qr_flutter: ^4.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+  fonts:
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/nunito_regular.ttf
+        - asset: assets/fonts/nunito_italic.ttf
+          style: italic
+        - asset: assets/fonts/nunito_light.ttf
+          weight: 300
+        - asset: assets/fonts/nunito_light_italic.ttf
+          weight: 300
+          style: italic
+        - asset: assets/fonts/nunito_extra_light.ttf
+          weight: 200
+        - asset: assets/fonts/nunito_extra_light_italic.ttf
+          weight: 200
+          style: italic
+        - asset: assets/fonts/nunito_medium.ttf
+          weight: 500
+        - asset: assets/fonts/nunito_medium_italic.ttf
+          weight: 500
+          style: italic
+        - asset: assets/fonts/nunito_semi_bold.ttf
+          weight: 600
+        - asset: assets/fonts/nunito_semi_bold_italic.ttf
+          weight: 600
+          style: italic
+        - asset: assets/fonts/nunito_bold.ttf
+          weight: 700
+        - asset: assets/fonts/nunito_bold_italic.ttf
+          weight: 700
+          style: italic
+        - asset: assets/fonts/nunito_extra_bold.ttf
+          weight: 800
+        - asset: assets/fonts/nunito_extra_bold_italic.ttf
+          weight: 800
+          style: italic
+        - asset: assets/fonts/nunito_black.ttf
+          weight: 900
+        - asset: assets/fonts/nunito_black_italic.ttf
+          weight: 900
+          style: italic
